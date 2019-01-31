@@ -1,8 +1,8 @@
-Welcome to the Y10GroupSDLC wiki!
+**Welcome to the Y10GroupSDLC wiki!**
 
-Agile Scrum 1:
+**Agile Scrum 1:**
 
-Roles Established:
+**Roles Established:**
 
 Krishna: Product Owner
 
@@ -12,13 +12,13 @@ Vikram: Game Coder
 
 Michael: Website Coder
 
-**Objectives: **
+**Objectives:**
 
 Create Website using HTML, CSS and Javascript (include the game, an introduction to the game, and a Nav Bar with buttons "About", "Help", and "Contact".
 
 Create Game based on favoured User Story (.io concept).
 
-Who Does What?
+**Who Does What?**
 
 Krishna: Responsible for advising/overseeing team and Scrum Master, setting objectives and deadlines and helping Vikram with coding game.
 
