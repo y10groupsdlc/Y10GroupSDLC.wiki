@@ -14,16 +14,16 @@ Michael: Website Coder
 
 **Objectives:**
 
-Create Website using HTML, CSS and Javascript (include the game, an introduction to the game, and a Nav Bar with buttons "About", "Help", and "Contact".
+1. Create Website using HTML, CSS and Javascript (include the game, an introduction to the game, and a Nav Bar with buttons "About", "Help", and "Contact".
 
-Create Game based on favoured User Story (.io concept).
+2. Create Game based on favoured User Story (.io concept).
 
 **Who Does What?**
 
-Krishna: Responsible for advising/overseeing team and Scrum Master, setting objectives and deadlines and helping Vikram with coding game.
+Krishna - Responsible for advising/overseeing team and Scrum Master, setting objectives and deadlines and helping Vikram with coding game.
 
-Alek: Responsible for running daily meetings, ensuring goals are met from Vikram and Michael, updating team on what has been completed daily, and helping Michael to code website.
+Alek - Responsible for running daily meetings, ensuring goals are met from Vikram and Michael, updating team on what has been completed daily, and helping Michael to code website.
 
-Vikram: Responsible for coding game, uploading photos/code to Github Repository and filling out Github Wiki
+Vikram - Responsible for coding game, uploading photos/code to Github Repository and filling out Github Wiki
 
-Michael: Responsible for coding website.
+Michael - Responsible for coding website.
