@@ -7,7 +7,7 @@ There were two central objectives for today's class to be completed. The first w
 
 **Blocking Issues:**
 
-Vikram - Time is an issue and constantly fails to push code so we can all access it (slows down process), Alek and Michael - Struggle with Javascript implementation, Alek - Not so strong with HTML, Coordinating issue with Alek and Michael over website because they do not have the same code with them at all times for the website
+Vikram - Time is an issue and code needs to be pushed faster so that we can all access it (slows down process), Alek and Michael - Struggle with Javascript implementation, Alek - Not so strong with HTML, Coordinating issue with Alek and Michael over website because they do not have the same code with them at all times for the website
 
 **Objectives:**
 
