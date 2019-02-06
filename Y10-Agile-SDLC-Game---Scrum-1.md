@@ -28,4 +28,4 @@ Vikram - Responsible for coding game, uploading photos/code to Github Repository
 
 Michael - Responsible for coding website.
 
-![img_1108](https://user-images.githubusercontent.com/43788606/52352212-350b3300-29fa-11e9-9430-00fff8b7bba6.jpg)
+![img_1108 1](https://user-images.githubusercontent.com/43788606/52352390-7dc2ec00-29fa-11e9-8962-eaf94720813b.jpg)
