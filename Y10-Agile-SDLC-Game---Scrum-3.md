@@ -27,3 +27,6 @@ Vikram - Finish coding game, help with presentation
 
 Michael - Finish coding website
 
+![img_0661](https://user-images.githubusercontent.com/43788606/52352828-51f43600-29fb-11e9-8ab3-ae3dbe79fb19.jpg)
+
+
