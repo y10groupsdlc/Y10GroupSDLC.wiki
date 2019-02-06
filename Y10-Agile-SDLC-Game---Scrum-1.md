@@ -27,3 +27,5 @@ Alek - Responsible for running daily meetings, ensuring goals are met from Vikra
 Vikram - Responsible for coding game, uploading photos/code to Github Repository and filling out Github Wiki
 
 Michael - Responsible for coding website.
+
+![img_1108](https://user-images.githubusercontent.com/43788606/52352212-350b3300-29fa-11e9-9430-00fff8b7bba6.jpg)
