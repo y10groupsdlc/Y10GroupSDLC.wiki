@@ -24,3 +24,5 @@ Alek - Checking in with Vikram and Michael for any successes or issues and repor
 Vikram - Must finish coding game and seek assistance from Krishna if necessary, has to ensure game meets quality standards and is innovative in several regards, must also fill out Wiki
 
 Michael - Has to complete coding the website to a high standard and seek feedback from team members/peers to understand what the user likes and doesn't (incorporate this), also has to work with Vikram to implement the game onto the website and write a description for the game
+
+![img_1130](https://user-images.githubusercontent.com/43788606/52352528-bd89d380-29fa-11e9-9abf-bb01c9462295.jpg)
