@@ -1,4 +1,4 @@
-# **Welcome to the Y10GroupSDLC wiki!**
+**Welcome to the Y10GroupSDLC wiki!**
 
 **User Story**
 As a <user of BvsY.io>
