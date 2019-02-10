@@ -1,6 +1,6 @@
 **Welcome to the Y10GroupSDLC wiki!**
 
-**Roles:**
+**Roles**
 <br>
 <br>
 Krishna Bambawale - Product Owner, Developer, Co-Head Presenter
