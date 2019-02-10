@@ -10,9 +10,7 @@ Michael Wilson - Web Designer, Tester, Co-Head Presenter
 
 **Final User Story**
 
-As a **teenage user**, I want **a multiplayer game similar to that of a well-known .io game that incorporates a multiplayer racing aspect, as well as innovative features such as a soundtrack**,
-so that I am **kept engaged throughout my experience**.
-This should be revised and completely achieved by **February 8th 2019**.
+As a **teenage user**, I want a **competitive multiplayer race game similar to that of a well-known .io game that incorporates an ability to control the other user’s fate through shooting projectiles, as well as innovative features such as audio and an effective color scheme**, so that I am **kept engaged throughout my experience**. This should be revised and completely achieved by **February 8th 2019**.
 
 **Predicted Burndown Chart**
 ![screen shot 2019-02-10 at 1 42 06 pm](https://user-images.githubusercontent.com/43788606/52537940-783b0e00-2d3a-11e9-9259-3d56a080d4ab.png)
