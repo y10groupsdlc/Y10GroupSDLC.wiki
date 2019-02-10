@@ -1,7 +1,7 @@
 **Welcome to the Y10GroupSDLC wiki!**
 
-**Roles:**
-
+**Roles: **
+<br>
 Krishna Bambawale - Product Owner, Developer, Co-Head Presenter
 Alek Lalovic - Scrum Master, Coder
 Vikram Rawal - Game Designer, Tester, Co-Head Presenter
