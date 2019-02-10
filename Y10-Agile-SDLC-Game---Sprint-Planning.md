@@ -10,7 +10,7 @@ Michael Wilson - Web Designer, Tester, Co-Head Presenter
 
 **Final User Story**
 
-As a **user**, I want **a multiplayer game similar to that of a well-known .io game that incorporates a a multiplayer racing aspect, as well as innovative features such as a soundtrack**,
+As a **teenage user**, I want **a multiplayer game similar to that of a well-known .io game that incorporates a multiplayer racing aspect, as well as innovative features such as a soundtrack**,
 so that I am **kept engaged throughout my experience**.
 This should be revised and completely achieved by **February 8th 2019**.
 
