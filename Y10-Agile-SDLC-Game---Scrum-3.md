@@ -9,7 +9,7 @@ To begin, I will assess the website: while HTML features were perfected includin
 **Blocking Issues:**
 
 **Issues:** Time Management (spent too much time on unimportant tasks), Not everyone pushed code to GitHub upon completion of work (reminders had to be sent)
-**Solutions:** During daily scrums while planning what tasks to do, prioritize certain ones and allocate and estimated amount of time needed for completion at a high quality, Once again demonstrate how to push code to Github and stress the importance of doing so (in regards to other team members roles)
+**Solutions:** During daily scrums while planning what tasks to do, prioritize certain ones and allocate an estimated amount of time needed for completion of work at a high quality, Once again demonstrate how to push code to Github and stress the importance of doing so (in regards to other team members roles)
 
 **Objectives:**
 
