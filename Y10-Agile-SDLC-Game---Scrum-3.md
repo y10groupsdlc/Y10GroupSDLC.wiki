@@ -3,7 +3,7 @@
 **Agile Scrum 3:**
 
 **Progress Review:**
-To begin, I will assess the website: while HTML features were perfected including the nav bar, very little CSS and Javascript were implemented to enhance the user’s experience on the website. Much work is to be done in the next day to fix this. As for the game, exponential progress was made. To align with the final two user stories we decided we combined the aspects of both a .io and racing game. Some of the specific criteria in relation to the game satisfied for this scrum were making it multiplayer and being able to explain all new code to team. The wiki was updated with detail and on time.
+To begin, I will assess the website: while HTML features were perfected including the nav bar, very little CSS and Javascript were implemented to enhance the user’s experience on the website. Much work is to be done in the next day to fix this. As for the game, exponential progress was made. To align with the final two user stories, we decided to combine the aspects of both a .io and racing game. Some of the specific criteria in relation to the game satisfied for this scrum were making it multiplayer and being able to explain all new code to team. The wiki was updated with detail and on time.
 
 
 **Blocking Issues:**
