@@ -3,7 +3,8 @@
 **Agile Scrum 3:**
 
 **Progress Review:**
-To begin, I will assess the website. It is clear that very little productive work was done to enhance our collective website since last meeting. Withstanding a few minor changes, including adding the names of all project creators, the issues concerning the lack of CSS added and "sleekness" leave much work for the website coders in these next few days. As for the game, once again steady progress was made. To align with the final two user stories we decided we combined the aspects of both a .io and racing game. Following the completion of these significant tasks, a detailed game description will be added to the website to explain to the users where our inspiration came from.
+To begin, I will assess the website: while HTML features were perfected including the nav bar, very little CSS and Javascript were implemented to enhance the user’s experience on the website. Much work is to be done in the next day to fix this. As for the game, exponential progress was made. To align with the final two user stories we decided we combined the aspects of both a .io and racing game. Some of the specific criteria in relation to the game satisfied for this scrum were making it multiplayer and being able to explain all new code to team. The wiki was updated with detail and on time.
+
 
 **Blocking Issues:**
 
