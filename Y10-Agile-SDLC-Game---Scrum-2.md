@@ -7,7 +7,8 @@ There were two central objectives for this Scrum: The first was to start coding 
 
 **Blocking Issues:**
 
-Vikram - Time is an issue and code needs to be pushed faster so that we can all access it (slows down process), Alek and Michael - Struggle with Javascript implementation, Alek - Not so strong with HTML, Coordinating issue with Alek and Michael over website because they do not have the same code with them at all times for the website
+**Issues:** Timeliness (completing tasks on time), Pushing code to Github (slows down everybody’s ability to proceed), Overestimation of javascript proficiency (web designer is concerned of how to properly implement javascript into website)
+**Solutions:** Set strict deadlines and ensure accountability by following up with everyone over progress, Go over a tutorial of how to push code to Github from computer and practice doing it, Web designer completes w3 javascript tutorials and seeks help whenever necessary from team members
 
 **Objectives:**
 
