@@ -8,7 +8,8 @@ To begin, I will assess the website: while HTML features were perfected includin
 
 **Blocking Issues:**
 
-Vikram - None, Krishna - Can not always access website code because it is not often pushed to Github, Alek - Still struggles with understanding some HTML, Michael - Still unsure of how to properly implement javascript into website
+Issues: Time Management (spent too much time on unimportant tasks), Not everyone pushed code to GitHub upon completion of work (reminders were sent necessary)
+Solutions: During daily scrums while planning what tasks to do, prioritize certain ones and allocate and estimated amount of time needed for completion at a high quality, Once again demonstrate how to push code to Github and stress the importance of doing so (in regards to other team members roles)
 
 **Objectives:**
 
